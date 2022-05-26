@@ -40,6 +40,7 @@ Vous devriez voir une adresse commençant par « 169.254.X.X » associée à vot
 Une fois votre Raspberry Pi connecté à Internet, vous pourrez installer les logiciels nécessaires au projet. Pour cela, ouvrez un terminal, puis entrez cette commande (elle doit tenir sur une seule ligne). Si vous ouvrez le PDF depuis votre RaspberryPi vous pourrez tout simplement copier la commande :
 
 `sudo apt install qtcreator qt5-default libqt5serialport5-dev libqt5charts5-dev cmake subversion tmux vim avrdude code`
+
 `sudo pip install matplotlib`
 
 Ceci installera notamment VS Code. Celui-ci pourra ensuite être utilisé pour installer Platform.IO depuis les extensions, et vous pourrez ainsi programmer directement votre Arduino depuis le RaspberryPi si vous le souhaitez.
