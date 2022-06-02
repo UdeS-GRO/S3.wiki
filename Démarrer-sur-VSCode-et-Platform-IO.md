@@ -19,8 +19,18 @@ Maintenant que platformIO est fonctionnel sur votre poste informatique, cette se
 2. Sélectionner "New project" ainsi que le type de votre carte (Arduino 2560), puis créer le projet.
 3. Ouvrir le fichier `main.cpp` qui ce situe dans le répertoire `src` et y ajouter ce texte :
 
+### Ouvrir un projet existant:
+1. Sélectionner l'icône "Home" dans la barre d'outils,
+2. Sélectionner ouvrir un projet,
+3. Sélectionner le dossier ou se trouve votre projet Arduino avec le fichier `platformeio.ini`
+4. Ouvrir.
+
 ### Utilisation la librairie libS3GRO
-1. Télécharger la librairie [libS3GRO](https://github.com/UdeS-GRO/LibS3GRO)
-2. Décompresser le fichier téléchargé
-3. Copier le répertoire LibS3GRO dans le répertoire lib de votre projet (vous pouvez simplement faire un "drag and drop").
-Voilà, vous pouvez vous référer à la section [librairie](https://github.com/UdeS-GRO/LibRobus/wiki/Librairie-libRobus) pour plus d'information sur les fonctions de la libraire.
+1. Créer ou ouvrer un projet platformeio,
+2. Ajouter après `framework = arduino` l'élément `lib_deps =  https://github.com/UdeS-GRO/LibS3GRO.git`
+
+### Troubleshoot si la compilation ne se fait pas bien:
+1. mettre à jour les packages: ouvrir un `PlateformeIO Core CLI` à partir de l'ongle Plateforme Io.
+* Inscrire `pio pkg update`
+* Une fois les packages installer, fermer et relancer le projet Arduino.
+
