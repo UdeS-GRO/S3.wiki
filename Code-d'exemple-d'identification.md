@@ -14,22 +14,16 @@
 git clone https://github.com/UdeS-GRO/S3.git
 ```
 
-### Initialisation des dossiers sur l'environnemnt de travail ArduinoIDE
-- Initialiser les dossiers de ArduinoIDE en le démarrant une première fois
-- Copier le contenu du dossier */home/pi/S3/Projet/LibrairiesArduino*
-  dans le dossier */home/pi/Arduino/Librairies*
-
 ### Initialisation de l'Arduino
-- Connecter l'Arduino au RaspberryPI avec le cable USB
-- Ouvrir le fichier */home/pi/S3/Projet/identification/CodeArduino/identification/identification.ino*
-- Choisir le bon type de carte (Atmega2560(mega2560)) sous l'onglet *Tools -> Board*
-- Choisir le bon port de communication serie correspondant à l'Arduino, sous l'onglet *Tools -> Port*
-  - (Si vous n'avez pas le modèle de marque Arduino, il est possible que le nom ne s'affiche pas dans les ports disponible)
-    - Dans ce cas, choisir le port USB0
+- Connecter l'Arduino au RaspberryPI avec le cable USB type B
+- Ouvrir VScode sur votre raspberrypi
+- Ouvrir à partir de PlateformeIO le dossier **identificationArduino** 
+- Vérifier les informations de Board et de dépendances dans le fichier plateformeio.ini
 - Vérifier et téléverser le programme sur l'arduino (Boutons Verify et Upload).
 
 ### Initialisation de l'application QT
-- Ouvrir le fichier */home/pi/S3/Projet/identification/codeQt/identification.pro*
+- Lancer le logiciel Qt Creator
+- Ouvrir le fichier */home/pi/S3/Projet/identification_Qt/identification.pro*
 - Dans QtCreator sélectionner le bouton "Configure project"
   - (Si vous n'avez pas le modèle de marque Arduino vous devrai changer le port de communication dans le code *yourmainwindow.h*)
     - Dans ce cas, changer le port *ttyACM0* pour *ttyUSB0*
