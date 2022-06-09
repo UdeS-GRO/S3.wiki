@@ -39,7 +39,7 @@ Vous devriez voir une adresse commençant par « 169.254.X.X » associée à vot
 
 Une fois votre Raspberry Pi connecté à Internet, vous pourrez installer les logiciels nécessaires au projet. Pour cela, ouvrez un terminal, puis entrez cette commande (elle doit tenir sur une seule ligne). Si vous ouvrez le PDF depuis votre RaspberryPi vous pourrez tout simplement copier la commande :
 
-`sudo apt install qtcreator qt5-default libqt5serialport5-dev libqt5charts5-dev cmake subversion tmux vim avrdude code`
+`sudo apt install qtcreator libqt5serialport5-dev libqt5charts5-dev cmake subversion tmux vim avrdude code`
 
 `sudo pip install matplotlib`
 
